@@ -1,8 +1,4 @@
-# ML Classification Model Comparison — Breast Cancer Diagnosis
-
-**Course:** M.Tech (AIML) — Machine Learning  
-**Assignment:** 2  
-**Institution:** BITS Pilani (Work Integrated Learning Programmes)
+# ML Classification Model Comparison - Breast Cancer Diagnosis
 
 ---
 
